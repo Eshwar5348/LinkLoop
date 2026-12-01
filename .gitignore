@@ -1,0 +1,8 @@
+
+# Keep database credentials private
+/config/database.php
+
+# Ignore temporary and system files
+.DS_Store
+Thumbs.db
+*.log
